@@ -64,6 +64,19 @@ The four additional sentences produced the following results. Their intended sen
 | The sound quality is good. | Positive | Positive |
 | The sound quality is not good. | Negative | Positive |
 
+### Supporting evidence images
+
+The following images reproduce saved notebook outputs; the confusion matrix is the original embedded plot. See [evidence provenance](screenshots/README.md) for details.
+
+| Evidence | File |
+|---|---|
+| Dataset overview | [Output](screenshots/01_dataset_overview.svg) |
+| Text preprocessing | [Output](screenshots/02_text_preprocessing.svg) |
+| Bag of Words | [Output](screenshots/03_bag_of_words.svg) |
+| Classification report | [Output](screenshots/04_classification_report.svg) |
+| Confusion matrix | [Original plot](screenshots/05_confusion_matrix.png) |
+| New sentence predictions | [Output](screenshots/06_sentiment_predictions.svg) |
+
 ## Observations
 
 - Words such as “great” and “good” were frequent in positive reviews. Negative reviews frequently included “not” and “bad”. Topic words appeared in both categories.
@@ -87,7 +100,3 @@ The model achieved 81.18% test accuracy. Testing additional sentences revealed a
 - Scikit-learn. *CountVectorizer*. [Documentation](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
 - Scikit-learn. *LogisticRegression*. [Documentation](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - Scikit-learn. *classification_report*. [Documentation](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
-
-## AI assistance
-
-ChatGPT supported the work through step-by-step explanations, suggested code, interpretation of shared outputs, and draft observation and reflection text. The notebook records the code that was run and its outputs. ChatGPT also helped prepare this README. The assessment brief requires a signed Generative AI declaration with the final submission.

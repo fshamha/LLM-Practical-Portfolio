@@ -18,4 +18,4 @@ This repository documents my practical work, with each lab added as it is comple
 4. Write learning outcomes and a personal reflection.
 5. Review the notebook and documentation, then update this portfolio.
 
-Open a lab's README for its dataset source and setup instructions. The notebooks include saved outputs so the results can also be reviewed without rerunning them. Sources and AI assistance are recorded in the lab documentation.
+Open a lab's README for its dataset source and setup instructions. The notebooks include saved outputs so the results can also be reviewed without rerunning them. Sources are recorded in the lab documentation. AI assistance is recorded separately in [AI-Usage.md](AI-Usage.md).
