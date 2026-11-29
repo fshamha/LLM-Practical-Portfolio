@@ -2,12 +2,18 @@
 
 **Product:** EcoReward
 
-The supplied presentation script identifies three presenter roles but contains name placeholders. Add the confirmed names and identify your own role before submission.
+## Group members
 
-| Presenter | Name | Assigned presentation section |
-|---|---|---|
-| Speaker 1 | To be confirmed | Slides 1–2: introduction and problem |
-| Speaker 2 | To be confirmed | Slides 3–4: solution concept and EcoPoints |
-| Speaker 3 | To be confirmed | Slides 5–6: prototype and LLM role, conclusion and Q&A |
+- Juraiz
+- Shamha
+- Amandi
 
-The roles are taken from the supplied script; actual delivery and individual contributions should be confirmed by the group.
+## Presentation roles
+
+The supplied presentation script assigns three speaker roles. The individual speaker assignments have not yet been confirmed.
+
+| Presenter | Assigned presentation section |
+|---|---|
+| Speaker 1 | Slides 1–2: introduction and problem |
+| Speaker 2 | Slides 3–4: solution concept and EcoPoints |
+| Speaker 3 | Slides 5–6: prototype and LLM role, conclusion and Q&A |
