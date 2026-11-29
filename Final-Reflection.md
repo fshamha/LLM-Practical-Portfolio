@@ -1,6 +1,10 @@
-# Generative AI usage record
+# Final Reflection
 
-## Lab 01 — Sentiment Analysis Using Traditional Machine Learning
+*Reflection to be completed by the student after the laboratory activities.*
+
+## AI usage record for review before submission
+
+### Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
 ChatGPT supported the work through step-by-step explanations, suggested code, interpretation of shared outputs, and draft observation and reflection text. The notebook records the code that was run and its outputs. ChatGPT also helped prepare this README. The assessment brief requires a signed Generative AI declaration with the final submission.
 
