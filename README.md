@@ -10,6 +10,7 @@ This repository documents my practical work, with each lab added as it is comple
 |---|---|---|---|
 | 1 | Sentiment analysis using traditional machine learning | [Lab 1 README](Lab-01-Machine-Learning/README.md) | [Notebook](Lab-01-Machine-Learning/notebooks/Lab_01_Sentiment_Analysis.ipynb) |
 | 2 | AI in everyday challenges — EcoReward (Group 6) | [Lab 2 README](Lab-02-LLM-Everyday-Life/README.md) | [Group activity](Lab-02-LLM-Everyday-Life/group-activity/activity-outcomes.md) |
+| 3 | Tiny Transformer language model | [Lab 3 README](Lab-03-Tiny-Transformer/README.md) | [Notebook](Lab-03-Tiny-Transformer/notebooks/Lab_03_Tiny_Transformer.ipynb) |
 
 ## Working through a lab
 
