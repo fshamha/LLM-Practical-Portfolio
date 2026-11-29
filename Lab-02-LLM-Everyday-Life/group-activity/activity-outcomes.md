@@ -15,6 +15,6 @@ The concept prioritizes reducing single-use plastic rather than rewarding attend
 
 The final mock-up illustrates the proposed interaction, not a deployed application or an experimental result.
 
-## Outstanding evidence
+## Supporting evidence and limitations
 
-The original EcoReward presentation is the selected supporting evidence. Original product-development prompts/responses may be added if available. No usage data or measured environmental impact was provided.
+The [original EcoReward presentation](../screenshots/EcoReward_Presentation.pptx) is the supporting evidence. Original product-development prompts/responses may be added if available. No usage data or measured environmental impact was provided.

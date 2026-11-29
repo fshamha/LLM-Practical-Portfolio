@@ -64,7 +64,8 @@ The group produced a six-slide product concept presentation and a three-presente
 - [Activity outcomes](group-activity/activity-outcomes.md)
 - [Group members](group-activity/group-members.md)
 - [Discussion summary](group-activity/discussion-summary.md)
-- [Presentation evidence index](screenshots/README.md) — original PowerPoint pending upload.
+- [EcoReward presentation (PowerPoint)](screenshots/EcoReward_Presentation.pptx)
+- [Presentation evidence index](screenshots/README.md)
 
 ## Observations and limitations
 
