@@ -17,4 +17,4 @@ The final mock-up illustrates the proposed interaction, not a deployed applicati
 
 ## Outstanding evidence
 
-Attach original presentation and script, slide captures, confirmed presenter names and original product-development prompts/responses where available. No usage data or measured environmental impact was provided.
+The original EcoReward presentation is the selected supporting evidence. Original product-development prompts/responses may be added if available. No usage data or measured environmental impact was provided.

@@ -62,9 +62,9 @@ The LLM would not calculate or change reward points. The lab brief also requires
 The group produced a six-slide product concept presentation and a three-presenter script. The mock-up on slide 5 shows a student tapping an ID, selecting a reusable cup and receiving five EcoPoints. Its example dashboard displays 145 EcoPoints, 31 plastic items avoided and $5 campus credit. These are illustrative prototype values, not measured outcomes.
 
 - [Activity outcomes](group-activity/activity-outcomes.md)
-- [Group members and presenter roles](group-activity/group-members.md)
+- [Group members](group-activity/group-members.md)
 - [Discussion summary](group-activity/discussion-summary.md)
-- [Presentation evidence index](screenshots/README.md)
+- [Presentation evidence index](screenshots/README.md) — original PowerPoint pending upload.
 
 ## Observations and limitations
 

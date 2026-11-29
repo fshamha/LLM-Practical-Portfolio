@@ -1,6 +1,6 @@
 # Presentation evidence
 
-The original presentation has six slides. The companion script describes the planned presentation by three speakers. The following index identifies the source evidence to attach here.
+The original presentation has six slides. The companion script describes the planned presentation by three speakers. The original PowerPoint is the selected supporting evidence. The following index describes its contents.
 
 | Slide | Evidence |
 |---|---|
@@ -11,4 +11,4 @@ The original presentation has six slides. The companion script describes the pla
 | 5 | Visual prototype and illustrative dashboard |
 | 6 | Proposed Eco Assistant and separation from reward calculation |
 
-The source presentation and script were supplied for documentation. Original slide exports and source files are prepared separately for upload; this index does not claim they are attached to GitHub yet. The slides illustrate a proposed product, not a working application.
+The original PowerPoint (`EcoReward_Presentation.pptx`) is pending upload to this folder. No presentation script, lab sheet or separate slide images are required as attachments under the selected evidence plan. The slides illustrate a proposed product, not a working application.
