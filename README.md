@@ -1,0 +1,21 @@
+# LLM & Generative AI Practical Portfolio
+
+**Module:** PUSL3205 — Large Language Models and Generative AI
+
+This repository documents my practical work, with each lab added as it is completed. Each lab includes its objective, implementation, results and evidence, observations, and learning outcomes.
+
+## Completed labs
+
+| Lab | Topic | Documentation | Implementation |
+|---|---|---|---|
+| 1 | Sentiment analysis using traditional machine learning | [Lab 1 README](Lab-01-Machine-Learning/README.md) | [Notebook](Lab-01-Machine-Learning/notebooks/Lab_01_Sentiment_Analysis.ipynb) |
+
+## Working through a lab
+
+1. Read the lab objective and required tasks.
+2. Implement and run each step, recording the outputs.
+3. Explain the results, errors, and limitations.
+4. Write learning outcomes and a personal reflection.
+5. Review the notebook and documentation, then update this portfolio.
+
+Open a lab's README for its dataset source and setup instructions. The notebooks include saved outputs so the results can also be reviewed without rerunning them. Sources and AI assistance are recorded in the lab documentation.
