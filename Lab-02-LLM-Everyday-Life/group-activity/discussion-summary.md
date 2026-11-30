@@ -18,4 +18,4 @@ This is a summary of the design decisions documented in the slides and script, n
 - What student activity data would the Eco Assistant need, and how can privacy be protected?
 - How could the group test whether the concept reduces plastic waste?
 
-These questions are suggested follow-up considerations, not claims about what the group discussed or implemented. Add the actual brainstorming prompts, responses and decisions if available.
+These questions are suggested follow-up considerations, not claims about what the group discussed or implemented.
