@@ -13,6 +13,7 @@ This repository documents my practical work, with each lab added as it is comple
 | 3 | Tiny Transformer language model | [Lab 3 README](Lab-03-Tiny-Transformer/README.md) | [Notebook](Lab-03-Tiny-Transformer/notebooks/Lab_03_Tiny_Transformer.ipynb) |
 | 4 | Fine-tuning an LLM using LoRA | [Lab 4 README](Lab-04-Fine-Tune/README.md) | [Notebook](Lab-04-Fine-Tune/notebooks/Lab_04_Fine_Tuning_LoRA_Final.ipynb) |
 | 5 | Retrieval-Augmented Generation — university knowledge assistant | [Lab 5 README](Lab-05-RAG-Pipeline/README.md) | [Source code](Lab-05-RAG-Pipeline/app.py) |
+| 6 | Tool-using agent with Ollama (Parts A–D) | [Lab 6 README](Lab-06-AI-Agents/README.md) | [Source code](Lab-06-AI-Agents/agent.py) |
 
 ## Working through a lab
 

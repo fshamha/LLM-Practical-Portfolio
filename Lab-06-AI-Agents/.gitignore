@@ -1,0 +1,21 @@
+# Local environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+credentials*.json
+client_secret*.json
+token*.json
+*.db
+*.db-*
+*.sqlite*
+university_index.json
+university_index.tmp
+data/*.pdf
+*.zip
+/test.txt
+/agent_testfilecreation.txt
+/lab6_test.txt
+/lab6_final_test.txt

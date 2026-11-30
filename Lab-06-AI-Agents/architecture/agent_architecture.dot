@@ -1,0 +1,17 @@
+digraph Agent {
+  graph [rankdir=TB, bgcolor="white", pad="0.2", nodesep="0.22", ranksep="0.5", fontname="Arial", label="Lab 06 | Tool-using agent", labelloc=t, fontsize=22];
+  node [shape=box, style="rounded,filled", fillcolor="#f4f6f9", color="#8796a8", fontname="Arial", fontsize=12, margin="0.16,0.12"];
+  edge [color="#62748a", arrowsize=0.7];
+  input [label="User request"];
+  route [label="Request routing\nLimit available tools"];
+  model [label="Llama 3.2 + LangChain\nSelect one tool and its arguments",fillcolor="#e6eff9"];
+  a [label="Part A\nWindows and system tools",fillcolor="#edf3ff"];
+  b [label="Part B\nSQLite memory",fillcolor="#e9f4ed"];
+  c [label="Part C\nHandbook search + RAG",fillcolor="#e9f4ed"];
+  d [label="Part D\nGoogle Calendar\nConfirm before creating",fillcolor="#fff4e4"];
+  result [label="Actual tool result\nDisplay in terminal",fillcolor="#e6eff9"];
+  input -> route -> model;
+  model -> {a b c d};
+  {rank=same; a b c d;}
+  {a b c d} -> result;
+}

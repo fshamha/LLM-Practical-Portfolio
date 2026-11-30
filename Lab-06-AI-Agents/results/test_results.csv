@@ -1,0 +1,18 @@
+part,test,request,observed_result,status,evidence
+A,Calculator,25 * 4,100 displayed in Windows Calculator,Pass,"01, 02"
+A,Date and time,Current date and time,"30 November 2026, 22:19:58, UTC+05:30",Pass,03
+A,Notepad,Write Hello Students,Text visible in new Notepad document,Pass,"04, 05"
+A,File search,Find Python files in project folder,18 Python files listed,Pass,06
+A,File creation,Create lab6_final_test.txt with Hello World,Tool reported file created; content not independently checked in final test,Pass (tool report),07
+A,System information,Show computer specifications,"Windows 11, 8 physical cores, 12 logical processors, 31.65 GiB usable RAM",Pass,08
+B,Save name,Remember sample name Alex,Saved name = Alex,Pass,09
+B,Recall name,What is my name?,Alex in separate execution,Pass,10
+B,Save course,Remember course Data Science,Saved course = Data Science,Pass,11
+B,Recall course,What is my course?,Data Science in separate execution,Pass,12
+B,Missing memory,What is my favourite colour?,No memory found,Pass,13
+C,Degree duration,Computer Science duration,"4 years, cited page 12",Pass,14
+C,Project credits,Software Engineering Honours Award Project,"6 credits; retrieved pages 9 and 10, not reference page 11",Partial (support not verified),15
+C,Module code,Artificial Intelligence in Computer Science,"CS403.3, cited page 14",Pass,16
+C,Missing information,Annual tuition fee for Computer Science,Information unavailable in retrieved excerpts,Pass,Terminal output
+D,Schedule,Check today’s schedule,No events found on 30 November 2026 in Sri Lanka time,Pass,17
+D,Create event,"Lab 6 Final Test, 1 December 2026, 10:00–10:30 AM",Created after confirmation; visible in Google Calendar,Pass,"18, 19"
