@@ -17,3 +17,7 @@ ChatGPT helped review the notebook, organize explanations, identify the executio
 ### Lab 04 — Fine-Tuning an LLM using LoRA
 
 ChatGPT helped review the earlier implementation, identify the model-comparison flaw, suggest corrected evaluation and training code, interpret the student’s recorded outputs, draft and refine explanatory text, add a manual-scoring safeguard, and organize repository evidence. The student ran the Colab experiment and reviewed the final notebook. Include the actual assistance in the required signed declaration.
+
+### Lab 05 — Retrieval-Augmented Generation
+
+ChatGPT helped review the local code, suggest the hybrid retrieval implementation and evaluation script, troubleshoot the interface, assess the recorded answers, calculate evaluation metrics, create the architecture diagram and graphs, and refine the documentation. The student ran the application and evaluation locally, provided the actual outputs and screenshots, and reviewed the portfolio. The advanced activity was completed individually. Review the actual assistance for the signed declaration.

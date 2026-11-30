@@ -1,0 +1,10 @@
+digraph RAG {
+ graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.43", fontname="DejaVu Sans", label="University AI Assistant — RAG architecture", labelloc=t, fontsize=20];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#94a3b8", fillcolor="#f1f5f9", margin="0.18,0.10"];
+ edge [color="#64748b", arrowsize=0.65, fontname="DejaVu Sans", fontsize=10];
+ subgraph cluster_index { label="1. Build the knowledge base"; color="#cbd5e1"; style=rounded; pdf [label="Upload PDFs\nStreamlit"]; chunks [label="Extract text and split into chunks\nPyMuPDF + LangChain"]; emb [label="Create embeddings\nQwen3 Embedding 0.6B"]; db [label="ChromaDB\nText, vectors and page metadata",shape=cylinder,fillcolor="#e0f2fe"]; pdf->chunks->emb->db; }
+ subgraph cluster_query { label="2. Retrieve evidence"; color="#cbd5e1"; style=rounded; question [label="User question\nChoose retrieval mode",fillcolor="#e0f2fe"]; basic [label="Basic: vector search\nUp to 5 chunks",fillcolor="#f1f5f9"]; vec [label="Vector search\nUp to 10 candidates",fillcolor="#dbeafe"]; bm [label="BM25 keyword search\nUp to 10 candidates",fillcolor="#dbeafe"]; fusion [label="Reciprocal Rank Fusion\nCombine rankings",fillcolor="#dbeafe"]; rerank [label="CrossEncoder reranking\nTop 10 fused candidates",fillcolor="#dbeafe"]; top [label="Up to 5 retrieved chunks",fillcolor="#e0f2fe"]; {rank=same; basic;vec;bm;} question->basic [label="Basic"]; question->vec [label="Hybrid"]; question->bm; vec->fusion; bm->fusion; fusion->rerank->top; basic->top; }
+ db->basic [style=dashed,label="vectors"]; db->vec [style=dashed]; db->bm [style=dashed,label="stored text"];
+ subgraph cluster_answer {label="3. Generate the answer";color="#cbd5e1";style=rounded; context [label="Question + retrieved text\nDocument names and page numbers"]; llm [label="Llama 3.2 3B via Ollama"]; answer [label="Answer and retrieved sources\nStreamlit chat",fillcolor="#dcfce7",color="#86b99b"]; context->llm->answer; }
+ top->context; question->context [style=dotted,constraint=false];
+}

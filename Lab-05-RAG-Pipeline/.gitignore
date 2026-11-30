@@ -1,0 +1,11 @@
+rag_env/
+.venv/
+__pycache__/
+*.py[cod]
+chroma_db/
+data/*
+!data/README.md
+.env
+*.log
+evaluation_results.csv
+!results/evaluation_results.csv

@@ -1,0 +1,11 @@
+question_id,question,expected_answer,reference_document,reference_page
+1,What is the duration of the Computer Science degree?,4 years,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,12
+2,What is the module code for Artificial Intelligence in Computer Science?,CS403.3,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,14
+3,How many credits is the Software Engineering Honours Award Project?,6 credits; module code SE401.6 if mentioned,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,11
+4,How long is the Multimedia internship?,90 days,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,18
+5,Which embedding model is specified in the RAG practical?,Qwen3 Embedding 0.6B,Lab_sheet_5.pdf,2
+6,Which retrieval techniques should Group 1 implement?,"BM25, vector retrieval, rank fusion and reranking",Lab_sheet_5.pdf,6
+7,How long is the Multimedia degree programme?,3 years,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,18
+8,What is the module name for SE401.6?,SE Honours Award Project,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,11
+9,What is the module name for CN204.3?,Network Security,COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf,16
+10,What is the annual tuition fee for Computer Science?,Information unavailable,,
