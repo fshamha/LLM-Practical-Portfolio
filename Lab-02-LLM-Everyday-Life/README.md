@@ -55,7 +55,7 @@ The product separates the fixed reward rules from language generation. The propo
 - Explain why actions receive points or zero points.
 - Convert activity records into readable weekly progress summaries.
 
-The LLM would not calculate or change reward points. The lab brief also requires an LLM as a product-development partner; the original prompts and generated responses have not been supplied and should be added if available.
+The LLM would not calculate or change reward points. The original prompts and generated responses are not included in this portfolio.
 
 ## Results and supporting evidence
 
@@ -73,9 +73,13 @@ A key strength of the concept is linking rewards to positive, verifiable behavio
 
 The concept still needs a reliable verification process; the script suggests staff confirmation or a check at the point of use. A live application, working ID integration, model evaluation and measured reduction in plastic waste are not evidenced by the supplied materials. The worksheet specifies a two-to-three-minute presentation; the supplied script is planned for approximately four-to-five minutes. Actual delivery duration is not documented.
 
-## Learning outcomes — review and personalize
+## Learning outcomes and reflection
 
-The activity illustrates how an everyday problem can be translated into a product concept, how LLM capabilities can be assigned to a suitable part of a system, and why deterministic business rules can be preferable for reward calculations. Add a personal reflection on the actual group contribution, the LLM prompts used and what was learned from the session before submission.
+Through this group activity, I learned how Large Language Models can support creative solutions to everyday problems. Our group developed EcoReward to encourage university students to reduce single-use plastic through a reward system. I contributed to developing the idea, suggesting features, preparing the presentation and presenting the concept.
+
+This activity helped me understand how LLMs can support brainstorming and product development. I also learned that not every part of a system needs an LLM. Fixed rules are more suitable for calculating reward points, while an LLM can provide personalised suggestions and explain a student's progress.
+
+Working as a group helped me develop my teamwork, creative thinking and problem-solving skills. Overall, this practical gave me a better understanding of how LLMs can be applied to real-world challenges beyond text generation.
 
 ## Source materials
 
